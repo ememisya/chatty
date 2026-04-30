@@ -16,6 +16,12 @@ sha256sum -c chatty2.gguf.sha256
 
 ### What's New?
 
+#### 2.2
+
+* Further fine tuning with more training steps, this time focusing on feed-forward layer leading to a noticable improvement over attention.
+
+#### 2.1
+
 * Further fine tuning on roleplay rules.
 * Quantized to Q8_0 instead of Q4_K_M.  (You can requantize, but you lose a lot of the finer reasoning capabilities.)
 * Shortened the required 'system' prompt to activate roleplay session to preserve more of the context size.
@@ -26,7 +32,7 @@ sha256sum -c chatty2.gguf.sha256
 |---|---|---|
 | general.architecture | str | llama |
 | general.type | str | model |
-| general.name | str | Chatty 2.1 |
+| general.name | str | Chatty 2.2 |
 | general.version | str | 2 |
 | general.basename | str | chatty |
 | general.size_label | str | 8.0B |
